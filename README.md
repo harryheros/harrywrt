@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> **This repository has been archived and is no longer maintained.**
->
-> For a next-generation firewall and network security operating system built for x86-64 hardware and virtual machines, check out our flagship project: **[GateNova](https://github.com/harryheros/gatenova)**.
-
 # HarryWrt
 
 > OpenWrt-based firmware in two editions: stable and predictable, with no bloat, no lock-in and no telemetry.
@@ -13,6 +8,11 @@
 [![Platform](https://img.shields.io/badge/platform-x86__64%20%7C%20NanoPi%20%7C%20Raspberry%20Pi%20%7C%20ARM64%20VM-orange.svg)](#downloads)
 
 [Editions](#editions) · [Downloads](#downloads) · [First boot](#first-boot) · [Upgrading](#upgrading) · [Installing packages](#installing-packages) · [Changelog](./CHANGELOG.md) · [License](#license)
+
+> [!IMPORTANT]
+> **This repository has been archived and is no longer maintained.**
+>
+> For a next-generation firewall and network security operating system built for x86-64 hardware and virtual machines, check out our flagship project: **[GateNova](https://github.com/harryheros/gatenova)**.
 
 Fully compatible with upstream OpenWrt packages: everything in the official feeds installs as usual.
 
