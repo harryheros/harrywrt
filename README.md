@@ -1,3 +1,9 @@
+[!IMPORTANT]
+**This repository has been archived and is no longer maintained.**
+
+For a next-generation firewall and network security operating system built for x86-64 hardware and virtual machines, check out our flagship project: **[GateNova](https://github.com/harryheros/gatenova)**.
+
+
 # HarryWrt
 
 > OpenWrt-based firmware in two editions: stable and predictable, with no bloat, no lock-in and no telemetry.
