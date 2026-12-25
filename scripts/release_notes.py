@@ -34,7 +34,7 @@ FOOTER = (
     "\n"
     f"See the full [changelog]({REPO_URL}/blob/main/CHANGELOG.md) for details.\n"
     "\n"
-    "Part of the Nova infrastructure toolkit.\n"
+    "Part of the Nova family.\n"
 )
 
 HEADING = re.compile(r"^## (\S+) \((\d{4}-\d{2}-\d{2})\)$")

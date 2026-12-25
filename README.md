@@ -111,4 +111,4 @@ uci delete dhcp.@dnsmasq[0].port && uci commit dhcp && /etc/init.d/dnsmasq resta
 
 Credits: OpenWrt, LuCI, the Openwrt-Passwall package feed (network cores), AdGuard Home (AdGuard).
 
-Part of the [Nova infrastructure toolkit](https://github.com/harryheros).
+Part of the [Nova family](https://github.com/harryheros).

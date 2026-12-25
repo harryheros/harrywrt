@@ -85,7 +85,7 @@ class TestReleaseNotes(unittest.TestCase):
         )
         self.assertTrue(notes.endswith(rn.FOOTER))
         self.assertIn("#downloads", rn.FOOTER)
-        self.assertIn("Part of the Nova infrastructure toolkit.", rn.FOOTER)
+        self.assertIn("Part of the Nova family.", rn.FOOTER)
 
     def test_two_part_tag(self):
         notes, found = rn.notes_for_tag("v9.0", self.SAMPLE)
